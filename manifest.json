@@ -811,7 +811,26 @@
           "published": "2026-11-16 14:27"
         }
       ]
+    },
+    {
+      "package": "tw.qiangni.car.mapbtn",
+      "name": "牆泥地圖鈕",
+      "versionCode": 2,
+      "versionName": "0.1.1",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.mapbtn-2/tw.qiangni.car.mapbtn-2.apk",
+      "sha256": "45ac761f96f8cfa4f21db862b935a9f75bda503f41f24487ed35aae2d13931ad",
+      "size": 2047529,
+      "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
+      "published": "2026-12-03 15:09",
+      "history": [
+        {
+          "versionCode": 2,
+          "versionName": "0.1.1",
+          "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
+          "published": "2026-12-03 15:09"
+        }
+      ]
     }
   ],
-  "updated": "2026-12-03 10:24"
+  "updated": "2026-12-03 15:09"
 }
