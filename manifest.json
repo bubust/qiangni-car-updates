@@ -1,49 +1,6 @@
 {
   "apps": [
     {
-      "package": "tw.qiangni.car.eq",
-      "name": "牆泥音響",
-      "versionCode": 5,
-      "versionName": "0.1.4",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.eq-5/tw.qiangni.car.eq-5.apk",
-      "sha256": "b9b57c72393ca96ae464b2ef5a57b2fa7d1de086c1a25948985c2a83054604f6",
-      "size": 2085701,
-      "notes": "整台車 EQ：Android Auto、安卓盒子沒自帶音效時也能調音",
-      "published": "2026-11-19 05:59",
-      "history": [
-        {
-          "versionCode": 5,
-          "versionName": "0.1.4",
-          "notes": "整台車 EQ：Android Auto、安卓盒子沒自帶音效時也能調音",
-          "published": "2026-11-19 05:59"
-        },
-        {
-          "versionCode": 4,
-          "versionName": "0.1.3",
-          "notes": "只在駕駛使用者跑（保護小電瓶）",
-          "published": "2026-11-18 19:00"
-        },
-        {
-          "versionCode": 3,
-          "versionName": "0.1.2",
-          "notes": "閃退／卡住自動回報到雲端",
-          "published": "2026-11-17 17:06"
-        },
-        {
-          "versionCode": 2,
-          "versionName": "0.1.1",
-          "notes": "打開畫面時原廠儀表不再變黑",
-          "published": "2026-11-16 16:18"
-        },
-        {
-          "versionCode": 1,
-          "versionName": "0.1.0",
-          "notes": "第一版：只調音樂的 EQ、情境音效、小憩模式",
-          "published": "2026-11-16 14:27"
-        }
-      ]
-    },
-    {
       "package": "tw.qiangni.car.key",
       "name": "牆泥鑰匙",
       "versionCode": 7,
@@ -805,7 +762,56 @@
           "published": "2026-11-13 17:15"
         }
       ]
+    },
+    {
+      "package": "tw.qiangni.car.eq",
+      "name": "tw.qiangni.car.eq",
+      "versionCode": 6,
+      "versionName": "0.2.0",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.eq-6/tw.qiangni.car.eq-6.apk",
+      "sha256": "d3d01a58e4d2d06cf8fe1d50e648b48598920aee474da61f554eb9bfdaa719a6",
+      "size": 2105249,
+      "notes": "音響 0.2.0：10 段調音、預設人聲、音量平衡、車速補償；沒放音樂時自動關（不再碰車外警示喇叭）",
+      "published": "2026-12-03 10:24",
+      "history": [
+        {
+          "versionCode": 6,
+          "versionName": "0.2.0",
+          "notes": "音響 0.2.0：10 段調音、預設人聲、音量平衡、車速補償；沒放音樂時自動關（不再碰車外警示喇叭）",
+          "published": "2026-12-03 10:24"
+        },
+        {
+          "versionCode": 5,
+          "versionName": "0.1.4",
+          "notes": "整台車 EQ：Android Auto、安卓盒子沒自帶音效時也能調音",
+          "published": "2026-11-19 05:59"
+        },
+        {
+          "versionCode": 4,
+          "versionName": "0.1.3",
+          "notes": "只在駕駛使用者跑（保護小電瓶）",
+          "published": "2026-11-18 19:00"
+        },
+        {
+          "versionCode": 3,
+          "versionName": "0.1.2",
+          "notes": "閃退／卡住自動回報到雲端",
+          "published": "2026-11-17 17:06"
+        },
+        {
+          "versionCode": 2,
+          "versionName": "0.1.1",
+          "notes": "打開畫面時原廠儀表不再變黑",
+          "published": "2026-11-16 16:18"
+        },
+        {
+          "versionCode": 1,
+          "versionName": "0.1.0",
+          "notes": "第一版：只調音樂的 EQ、情境音效、小憩模式",
+          "published": "2026-11-16 14:27"
+        }
+      ]
     }
   ],
-  "updated": "2026-11-26 15:37"
+  "updated": "2026-12-03 10:24"
 }
