@@ -882,14 +882,20 @@
     {
       "package": "tw.qiangni.car.ktv",
       "name": "牆泥 KTV",
-      "versionCode": 5,
-      "versionName": "0.1.4",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-5/tw.qiangni.car.ktv-5.apk",
-      "sha256": "6c0b293ec69079b2b8315fe88357eaff0716ea29aff695e5969b002b64206273",
-      "size": 2119177,
-      "notes": "版面調整：影片縮小在左、按鍵排右邊（可放大）、播歌時隱藏標題、已點縮成一行、歌單每首一行",
-      "published": "2026-12-06 13:12",
+      "versionCode": 6,
+      "versionName": "0.1.5",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-6/tw.qiangni.car.ktv-6.apk",
+      "sha256": "19b352cf7460980a97fb2eb3ba77214c3c702a4eeb73ce4f0ddab0a00697afd8",
+      "size": 2118985,
+      "notes": "版面：影片整頁寬、下方細列（暫停／切歌／功能），功能鍵摺疊、10 秒自動收回；螢幕、歌詞、點歌放大",
+      "published": "2026-12-06 13:28",
       "history": [
+        {
+          "versionCode": 6,
+          "versionName": "0.1.5",
+          "notes": "版面：影片整頁寬、下方細列（暫停／切歌／功能），功能鍵摺疊、10 秒自動收回；螢幕、歌詞、點歌放大",
+          "published": "2026-12-06 13:28"
+        },
         {
           "versionCode": 5,
           "versionName": "0.1.4",
@@ -923,5 +929,5 @@
       ]
     }
   ],
-  "updated": "2026-12-06 13:12"
+  "updated": "2026-12-06 13:28"
 }
