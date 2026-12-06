@@ -819,31 +819,6 @@
       ]
     },
     {
-      "package": "tw.qiangni.car.ktv",
-      "name": "牆泥 KTV",
-      "versionCode": 2,
-      "versionName": "0.1.1",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-2/tw.qiangni.car.ktv-2.apk",
-      "sha256": "f7800219285ae3feca03315c4777fd298deeda7a9d88f099038a79e99ee20cfa",
-      "size": 2110089,
-      "notes": "點歌機樣式（一列一首）、已點列常駐、影片直接在頁面播、暫停重唱切歌原唱伴唱；行駛中影片照常顯示（R 檔關畫面）",
-      "published": "2026-12-06 11:41",
-      "history": [
-        {
-          "versionCode": 2,
-          "versionName": "0.1.1",
-          "notes": "點歌機樣式（一列一首）、已點列常駐、影片直接在頁面播、暫停重唱切歌原唱伴唱；行駛中影片照常顯示（R 檔關畫面）",
-          "published": "2026-12-06 11:41"
-        },
-        {
-          "versionCode": 1,
-          "versionName": "0.1.0",
-          "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
-          "published": "2026-12-06 09:06"
-        }
-      ]
-    },
-    {
       "package": "tw.qiangni.car.eq",
       "name": "牆泥音響",
       "versionCode": 8,
@@ -903,7 +878,38 @@
           "published": "2026-11-16 14:27"
         }
       ]
+    },
+    {
+      "package": "tw.qiangni.car.ktv",
+      "name": "牆泥 KTV",
+      "versionCode": 3,
+      "versionName": "0.1.2",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-3/tw.qiangni.car.ktv-3.apk",
+      "sha256": "883932a19dd863aa5fd8f8b81b1b2a31da762a712d224f99ba485feb8b5bffc6",
+      "size": 2115729,
+      "notes": "KTV 版面美化：霓虹影片框、遙控器式按鍵、分段開關、兩行分頁、名次章、漸層標題",
+      "published": "2026-12-06 12:12",
+      "history": [
+        {
+          "versionCode": 3,
+          "versionName": "0.1.2",
+          "notes": "KTV 版面美化：霓虹影片框、遙控器式按鍵、分段開關、兩行分頁、名次章、漸層標題",
+          "published": "2026-12-06 12:12"
+        },
+        {
+          "versionCode": 2,
+          "versionName": "0.1.1",
+          "notes": "點歌機樣式（一列一首）、已點列常駐、影片直接在頁面播、暫停重唱切歌原唱伴唱；行駛中影片照常顯示（R 檔關畫面）",
+          "published": "2026-12-06 11:41"
+        },
+        {
+          "versionCode": 1,
+          "versionName": "0.1.0",
+          "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
+          "published": "2026-12-06 09:06"
+        }
+      ]
     }
   ],
-  "updated": "2026-12-06 11:48"
+  "updated": "2026-12-06 12:12"
 }
