@@ -882,14 +882,20 @@
     {
       "package": "tw.qiangni.car.ktv",
       "name": "牆泥 KTV",
-      "versionCode": 3,
-      "versionName": "0.1.2",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-3/tw.qiangni.car.ktv-3.apk",
-      "sha256": "883932a19dd863aa5fd8f8b81b1b2a31da762a712d224f99ba485feb8b5bffc6",
-      "size": 2115729,
-      "notes": "KTV 版面美化：霓虹影片框、遙控器式按鍵、分段開關、兩行分頁、名次章、漸層標題",
-      "published": "2026-12-06 12:12",
+      "versionCode": 4,
+      "versionName": "0.1.3",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-4/tw.qiangni.car.ktv-4.apk",
+      "sha256": "1b22610b4b37c8cf19f4f52c364ef920354900aebfb4c577cb87990a1a6e53cc",
+      "size": 2115725,
+      "notes": "修好影片在頁面內播不出來（YouTube 錯誤 152）：播放頁來源改成 App 自己的網址",
+      "published": "2026-12-06 12:39",
       "history": [
+        {
+          "versionCode": 4,
+          "versionName": "0.1.3",
+          "notes": "修好影片在頁面內播不出來（YouTube 錯誤 152）：播放頁來源改成 App 自己的網址",
+          "published": "2026-12-06 12:39"
+        },
         {
           "versionCode": 3,
           "versionName": "0.1.2",
@@ -911,5 +917,5 @@
       ]
     }
   ],
-  "updated": "2026-12-06 12:12"
+  "updated": "2026-12-06 12:39"
 }
