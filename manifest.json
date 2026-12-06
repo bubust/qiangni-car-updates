@@ -764,16 +764,60 @@
       ]
     },
     {
-      "package": "tw.qiangni.car.eq",
-      "name": "tw.qiangni.car.eq",
-      "versionCode": 6,
-      "versionName": "0.2.0",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.eq-6/tw.qiangni.car.eq-6.apk",
-      "sha256": "d3d01a58e4d2d06cf8fe1d50e648b48598920aee474da61f554eb9bfdaa719a6",
-      "size": 2105249,
-      "notes": "音響 0.2.0：10 段調音、預設人聲、音量平衡、車速補償；沒放音樂時自動關（不再碰車外警示喇叭）",
-      "published": "2026-12-03 10:24",
+      "package": "tw.qiangni.car.mapbtn",
+      "name": "牆泥地圖鈕",
+      "versionCode": 2,
+      "versionName": "0.1.1",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.mapbtn-2/tw.qiangni.car.mapbtn-2.apk",
+      "sha256": "45ac761f96f8cfa4f21db862b935a9f75bda503f41f24487ed35aae2d13931ad",
+      "size": 2047529,
+      "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
+      "published": "2026-12-03 15:09",
       "history": [
+        {
+          "versionCode": 2,
+          "versionName": "0.1.1",
+          "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
+          "published": "2026-12-03 15:09"
+        }
+      ]
+    },
+    {
+      "package": "tw.qiangni.car.ktv",
+      "name": "牆泥 KTV",
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-1/tw.qiangni.car.ktv-1.apk",
+      "sha256": "5b2143925ed13aa731bc892e49bd8ed60d60e3b47732af9503b12f9ce13d41e6",
+      "size": 2096429,
+      "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
+      "published": "2026-12-06 09:06",
+      "history": [
+        {
+          "versionCode": 1,
+          "versionName": "0.1.0",
+          "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
+          "published": "2026-12-06 09:06"
+        }
+      ]
+    },
+    {
+      "package": "tw.qiangni.car.eq",
+      "name": "牆泥音響",
+      "versionCode": 7,
+      "versionName": "0.2.1",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.eq-7/tw.qiangni.car.eq-7.apk",
+      "sha256": "0423e1068f429f616f29cf9d564aa9a9cb349e645b08b1518a4ee090405e8ea5",
+      "size": 2108129,
+      "notes": "音響：新增 KTV 消音（原音／人聲減弱／只留左右聲道，由牆泥 KTV 以簽章權限控制，只套在 YouTube）；人聲減弱改走 10 段 Tuner",
+      "published": "2026-12-06 09:13",
+      "history": [
+        {
+          "versionCode": 7,
+          "versionName": "0.2.1",
+          "notes": "音響：新增 KTV 消音（原音／人聲減弱／只留左右聲道，由牆泥 KTV 以簽章權限控制，只套在 YouTube）；人聲減弱改走 10 段 Tuner",
+          "published": "2026-12-06 09:13"
+        },
         {
           "versionCode": 6,
           "versionName": "0.2.0",
@@ -811,45 +855,7 @@
           "published": "2026-11-16 14:27"
         }
       ]
-    },
-    {
-      "package": "tw.qiangni.car.mapbtn",
-      "name": "牆泥地圖鈕",
-      "versionCode": 2,
-      "versionName": "0.1.1",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.mapbtn-2/tw.qiangni.car.mapbtn-2.apk",
-      "sha256": "45ac761f96f8cfa4f21db862b935a9f75bda503f41f24487ed35aae2d13931ad",
-      "size": 2047529,
-      "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
-      "published": "2026-12-03 15:09",
-      "history": [
-        {
-          "versionCode": 2,
-          "versionName": "0.1.1",
-          "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
-          "published": "2026-12-03 15:09"
-        }
-      ]
-    },
-    {
-      "package": "tw.qiangni.car.ktv",
-      "name": "牆泥 KTV",
-      "versionCode": 1,
-      "versionName": "0.1.0",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-1/tw.qiangni.car.ktv-1.apk",
-      "sha256": "5b2143925ed13aa731bc892e49bd8ed60d60e3b47732af9503b12f9ce13d41e6",
-      "size": 2096429,
-      "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
-      "published": "2026-12-06 09:06",
-      "history": [
-        {
-          "versionCode": 1,
-          "versionName": "0.1.0",
-          "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
-          "published": "2026-12-06 09:06"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-06 09:06"
+  "updated": "2026-12-06 09:13"
 }
