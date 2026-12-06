@@ -830,7 +830,26 @@
           "published": "2026-12-03 15:09"
         }
       ]
+    },
+    {
+      "package": "tw.qiangni.car.ktv",
+      "name": "牆泥 KTV",
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-1/tw.qiangni.car.ktv-1.apk",
+      "sha256": "5b2143925ed13aa731bc892e49bd8ed60d60e3b47732af9503b12f9ce13d41e6",
+      "size": 2096429,
+      "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
+      "published": "2026-12-06 09:06",
+      "history": [
+        {
+          "versionCode": 1,
+          "versionName": "0.1.0",
+          "notes": "新 app 牆泥 KTV：KKBOX 華語／台語排行榜與經典金曲點唱機，YouTube 伴唱，消音（原音／人聲減弱／單聲道）、已點歌單、隨機點歌、搜尋",
+          "published": "2026-12-06 09:06"
+        }
+      ]
     }
   ],
-  "updated": "2026-12-03 15:09"
+  "updated": "2026-12-06 09:06"
 }
