@@ -855,16 +855,53 @@
       ]
     },
     {
-      "package": "tw.qiangni.car.ktv",
-      "name": "牆泥 KTV",
-      "versionCode": 7,
-      "versionName": "0.1.6",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-7/tw.qiangni.car.ktv-7.apk",
-      "sha256": "5fd26c52dc5cb971cea09d074bbf1d21538d89b0fc75c7d96d2d73bc6aa781fe",
-      "size": 2149833,
-      "notes": "KTV 0.1.6：搜尋 YouTube、純伴奏、降 CPU；新增 CPU 監看（超過 15% 先暫停並記錄上傳）、車機規格回報",
-      "published": "2026-12-15 22:10",
+      "package": "tw.qiangni.car.mapbtn",
+      "name": "tw.qiangni.car.mapbtn",
+      "versionCode": 4,
+      "versionName": "0.1.3",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.mapbtn-4/tw.qiangni.car.mapbtn-4.apk",
+      "sha256": "0ca7d7f76d9e3fdfda7054aef135793c17fa14c8a7f9395832e81705c9ea2506",
+      "size": 2066533,
+      "notes": "視窗不見自動補回、回報被關掉的原因",
+      "published": "2026-12-19 12:21",
       "history": [
+        {
+          "versionCode": 4,
+          "versionName": "0.1.3",
+          "notes": "視窗不見自動補回、回報被關掉的原因",
+          "published": "2026-12-19 12:21"
+        },
+        {
+          "versionCode": 3,
+          "versionName": "0.1.2",
+          "notes": "快捷鈕：一顆按鈕收合 地圖／YT／唱歌／首頁，點開直排跳出，10 秒沒用自動縮回；名稱改牆泥快捷鈕",
+          "published": "2026-12-06 09:51"
+        },
+        {
+          "versionCode": 2,
+          "versionName": "0.1.1",
+          "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
+          "published": "2026-12-03 15:09"
+        }
+      ]
+    },
+    {
+      "package": "tw.qiangni.car.ktv",
+      "name": "tw.qiangni.car.ktv",
+      "versionCode": 8,
+      "versionName": "0.1.7",
+      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.ktv-8/tw.qiangni.car.ktv-8.apk",
+      "sha256": "8027fc18b17d22f2da814b41238f71d3fdb5c3604900260f6284398d0a7a008e",
+      "size": 2155585,
+      "notes": "畫質上限、CPU高自動降畫質、YouTube鍵直接播這首、停車全螢幕",
+      "published": "2026-12-19 14:44",
+      "history": [
+        {
+          "versionCode": 8,
+          "versionName": "0.1.7",
+          "notes": "畫質上限、CPU高自動降畫質、YouTube鍵直接播這首、停車全螢幕",
+          "published": "2026-12-19 14:44"
+        },
         {
           "versionCode": 7,
           "versionName": "0.1.6",
@@ -908,38 +945,7 @@
           "published": "2026-12-06 09:06"
         }
       ]
-    },
-    {
-      "package": "tw.qiangni.car.mapbtn",
-      "name": "tw.qiangni.car.mapbtn",
-      "versionCode": 4,
-      "versionName": "0.1.3",
-      "url": "https://github.com/bubust/qiangni-car-updates/releases/download/tw.qiangni.car.mapbtn-4/tw.qiangni.car.mapbtn-4.apk",
-      "sha256": "0ca7d7f76d9e3fdfda7054aef135793c17fa14c8a7f9395832e81705c9ea2506",
-      "size": 2066533,
-      "notes": "視窗不見自動補回、回報被關掉的原因",
-      "published": "2026-12-19 12:21",
-      "history": [
-        {
-          "versionCode": 4,
-          "versionName": "0.1.3",
-          "notes": "視窗不見自動補回、回報被關掉的原因",
-          "published": "2026-12-19 12:21"
-        },
-        {
-          "versionCode": 3,
-          "versionName": "0.1.2",
-          "notes": "快捷鈕：一顆按鈕收合 地圖／YT／唱歌／首頁，點開直排跳出，10 秒沒用自動縮回；名稱改牆泥快捷鈕",
-          "published": "2026-12-06 09:51"
-        },
-        {
-          "versionCode": 2,
-          "versionName": "0.1.1",
-          "notes": "地圖鈕可以調大小（設定頁「變大＋／變小－」）",
-          "published": "2026-12-03 15:09"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-19 12:21"
+  "updated": "2026-12-19 14:44"
 }
